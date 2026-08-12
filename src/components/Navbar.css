@@ -1,0 +1,15 @@
+ul{
+    display: flex;
+    padding: 40px;
+    gap: 40px;
+    background-color: brown;
+    
+}
+li{
+    list-style: none;
+
+}
+.ink{
+    text-decoration: none;
+    color: white;
+}
